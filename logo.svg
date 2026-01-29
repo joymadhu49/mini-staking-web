@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ffa3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#grad1)" opacity="0.15"/>
+  
+  <!-- Main shell shape -->
+  <path d="M256 80
+           C350 80 420 140 420 220
+           C420 280 380 330 320 360
+           L320 420
+           C320 440 304 456 284 456
+           L228 456
+           C208 456 192 440 192 420
+           L192 360
+           C132 330 92 280 92 220
+           C92 140 162 80 256 80Z"
+        fill="url(#grad1)"/>
+  
+  <!-- Inner accent -->
+  <ellipse cx="256" cy="200" rx="100" ry="60" fill="url(#grad2)" opacity="0.9"/>
+  
+  <!-- Shell spiral line -->
+  <path d="M256 160
+           C300 160 340 180 360 220
+           C380 260 360 300 320 330"
+        fill="none" stroke="#0a0a0f" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Dollar sign -->
+  <text x="256" y="225" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="50" font-weight="bold" fill="#0a0a0f">$</text>
+  
+  <!-- Glow effect -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="url(#grad1)" stroke-width="2" opacity="0.3"/>
+</svg>
